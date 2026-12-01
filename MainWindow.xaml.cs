@@ -6,7 +6,7 @@ using System.Windows.Controls;
 using System.Windows.Input;
 using System.Windows.Media;
 
-namespace PowerDesk;
+namespace TheShutdownButton;
 
 public partial class MainWindow : Window
 {

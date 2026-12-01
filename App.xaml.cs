@@ -1,6 +1,6 @@
 using System.Windows;
 
-namespace PowerDesk;
+namespace TheShutdownButton;
 
 public partial class App : Application
 {

@@ -1,10 +1,10 @@
-# Power Desk
+# the-shutdown-button
 
 RDP 接続先の Windows PC で起動する、E Ink タブレット向けの電源操作アプリです。
 
 ## 起動
 
-`artifacts\win-x64\PowerDesk.exe` を RDP 接続先の PC で開きます。実行には Windows x64 と [.NET Desktop Runtime 10 x64](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) が必要です。
+`artifacts\win-x64\the-shutdown-button.exe` を RDP 接続先の PC で開きます。実行には Windows x64 と [.NET Desktop Runtime 10 x64](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) が必要です。
 
 シャットダウンまたは再起動を押すと、同じウィンドウに確認が表示されます。「実行」でその PC に電源操作を要求します。キャンセルまたは Esc で元の画面に戻れます。電源操作には Windows アカウントのシャットダウン権限が必要です。
 

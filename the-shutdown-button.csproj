@@ -5,10 +5,11 @@
     <UseWPF>true</UseWPF>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
-    <ApplicationIcon>Assets\PowerDesk.ico</ApplicationIcon>
+    <RootNamespace>TheShutdownButton</RootNamespace>
+    <ApplicationIcon>Assets\the-shutdown-button.ico</ApplicationIcon>
     <DefaultItemExcludes>$(DefaultItemExcludes);artifacts\**</DefaultItemExcludes>
   </PropertyGroup>
   <ItemGroup>
-    <Resource Include="Assets\PowerDesk.ico" />
+    <Resource Include="Assets\the-shutdown-button.ico" />
   </ItemGroup>
 </Project>

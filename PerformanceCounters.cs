@@ -1,6 +1,6 @@
 using System.Runtime.InteropServices;
 
-namespace PowerDesk;
+namespace TheShutdownButton;
 
 internal sealed class PerformanceCounters : IDisposable
 {
